@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: drishti-ai-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: DRISHTI_CORS_ORIGINS
+        value: https://drishti-ai.anchit-tandon.com,https://make-india-safe.anchit-tandon.com

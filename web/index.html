@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drishti AI - Visual Intelligence &amp; Situational Awareness Platform</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">D</div>
+      <div>
+        <div class="brand-title">DRISHTI AI <span class="badge-api">API v1</span></div>
+        <div class="brand-sub">Visual Intelligence, Temporal Reasoning &amp; Situational Awareness</div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span id="health-pill" class="pill pill-muted">Checking API...</span>
+      <button id="theme-toggle" class="btn btn-ghost btn-sm" type="button">Light Theme</button>
+      <button id="auth-btn" class="btn btn-primary btn-sm" type="button">Sign In</button>
+      <button id="mobile-menu-btn" class="btn btn-ghost btn-sm mobile-only" type="button">Menu</button>
+    </div>
+  </header>
+
+  <div class="policy-banner">
+    <span><strong>ETHICAL AI &amp; RUNTIME NOTICE:</strong> Local CPU OpenCV/NumPy inference active. Observable cues are separated from AI interpretations. Facial recognition, covert lip-reading, and emotion profiling are disabled.</span>
+  </div>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Drishti AI Modules"></aside>
+    <main id="main-view" class="main-view">
+      <div class="loading-box">Loading Drishti AI Intelligence Workspace...</div>
+    </main>
+  </div>
+
+  <div id="auth-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="auth-modal-title">Sign In to Drishti AI</h2>
+        <button id="auth-close" class="btn btn-ghost btn-sm" type="button">Close</button>
+      </div>
+      <form id="login-form" class="form-stack">
+        <label>Email
+          <input id="login-email" type="email" value="admin@drishti-ai.anchit-tandon.com" required />
+        </label>
+        <label>Password
+          <input id="login-password" type="password" value="DrishtiAdmin@2026" required />
+        </label>
+        <div class="hint">Default dev credentials prefilled for local verification. Change DRISHTI_ADMIN_PASSWORD in production.</div>
+        <div id="login-error" class="error-text hidden"></div>
+        <button class="btn btn-primary" type="submit">Authenticate</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>
